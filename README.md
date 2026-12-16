@@ -9,7 +9,7 @@
 
 CppMT5 connects to real MetaTrader 5 terminals through the MetaRPC gRPC gateway — read the account, stream live prices, and place/manage orders from C++.
 
-**Test a connected demo terminal.** [Read the account summary with C++ over REST](https://mrpc.pro/sdks/cpp?lang=en&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=cppmt5_en&platform=mt5#request). Select **MT5** and use your existing terminal ID and API key on the server. [Compare broker server latency](https://mrpc.pro/broker-ping?lang=en&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=cppmt5_en) from Germany and Singapore.
+**Test a connected demo terminal.** [Read the account summary with C++ over REST](https://mrpc.pro/sdks/cpp?lang=en&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=cppmt5_en&platform=mt5#request). [Preview the C++ REST request](https://livecodes.io/?mode=result&config=https://raw.githubusercontent.com/MetaRPC/MetaRPC/0243b5b48ba2d9336d17efe451fc492f5b6d1d2a/request-lab/livecodes.json&htmlAttrs=data-lab%3D%22mt5--cpp%22) without credentials, or run it on your server with your API key and MT5 terminal ID. [Compare broker server latency](https://mrpc.pro/broker-ping?lang=en&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=cppmt5_en) from Germany and Singapore.
 
 [Check five sample quotes in C++](https://godbolt.org/clientstate/eyJzZXNzaW9ucyI6W3siaWQiOjEsImxhbmd1YWdlIjoiYysrIiwic291cmNlIjoiLy8gTWV0YVJQQyB8IFN5bnRoZXRpYyBxdW90ZXMgaW4gaW50ZWdlciBwb2ludHMsIHRpbWVzIGluIG1zLiBObyBhY2NvdW50IG5lZWRlZC5cbiNpbmNsdWRlIDxpb3N0cmVhbT5cbiNpbmNsdWRlIDxzdHJpbmc+XG5cbnN0ZDo6c3RyaW5nIGNoZWNrKGludCBiaWQsIGludCBhc2ssIGxvbmcgbG9uZyBhZ2VfbXMpIHtcbiAgICBpZiAoYWdlX21zIDwgMCkgcmV0dXJuIFwiZnV0dXJlXCI7XG4gICAgaWYgKGFnZV9tcyA+IDIwMDApIHJldHVybiBcInN0YWxlXCI7XG4gICAgaWYgKGFzayA8IGJpZCkgcmV0dXJuIFwiY3Jvc3NlZFwiO1xuICAgIHJldHVybiBcInNwcmVhZD1cIiArIHN0ZDo6dG9fc3RyaW5nKGFzayAtIGJpZCk7XG59XG5cbmludCBtYWluKCkge1xuICAgIGNvbnN0IGludCB0aWNrc1tdWzNdID0ge1xuICAgICAgICB7MTA4NDIwLDEwODQzMiw5ODAwfSwgezEwODQyMCwxMDg0MzIsNzk5OX0sXG4gICAgICAgIHsxMDg0MzIsMTA4NDIwLDk5MDB9LCB7MTA4NDIwLDEwODQzMiwxMDAwMX0sXG4gICAgICAgIHsxMDg0MjAsMTA4NDIwLDgwMDB9XG4gICAgfTtcbiAgICBmb3IgKGF1dG8gJnEgOiB0aWNrcylcbiAgICAgICAgc3RkOjpjb3V0IDw8IGNoZWNrKHFbMF0sIHFbMV0sIDEwMDAwTEwgLSBxWzJdKSA8PCAnXFxuJztcbn1cbiIsImV4ZWN1dG9ycyI6W3siY29tcGlsZXIiOnsiaWQiOiJnMTQyIiwibGlicyI6W10sIm9wdGlvbnMiOiIifSwic3RkaW4iOiIiLCJhcmd1bWVudHMiOiIifV19XX0=) in Compiler Explorer. See how a stale MT5 tick differs from a crossed quote. Use synthetic data only. [Local code and 16 language guides](https://github.com/MetaRPC/MetaRPC/tree/main/quote-check).
 
@@ -118,7 +118,7 @@ Then launch the **interactive menu** and pick a demo by number, or run one direc
 
 Connecting to MetaRPC production (`mt5.mrpc.pro:443`) requires an API key:
 
-1. **Sign up** — free at [https://mrpc.pro/signup](https://mrpc.pro/signup).
+1. **Sign up** — free at [https://mrpc.pro/signup](https://mrpc.pro/signup?lang=en&utm_source=github&utm_medium=referral&utm_campaign=sdk_readme_signup&utm_content=cppmt5_en).
 2. **Generate a key** — in the portal at [https://mrpc.pro/my](https://mrpc.pro/my), under **API Keys**.
 3. **Provide it** — the SDK reads the `MRPC_API_KEY` environment variable (falling back to `TRIAL`) and sends it as the `apikey` metadata header on every call. You can also pass it to the layer constructor or set `api_key` in `config.json`.
 
