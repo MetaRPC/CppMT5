@@ -118,7 +118,7 @@ MT5 creates the account and shows:
 
 ### Step 8️⃣ — Connect from CppMT5
 
-You also need a MetaRPC API key (free) — sign up at [https://mrpc.pro/signup](https://mrpc.pro/signup) and generate one at [https://mrpc.pro/my](https://mrpc.pro/my). Provide it via the `MRPC_API_KEY` environment variable (or the constructor / `config.json`):
+You also need a MetaRPC API key (free) — sign up at [https://mrpc.pro/signup](https://mrpc.pro/signup?lang=en&utm_source=github&utm_medium=referral&utm_campaign=sdk_docs_signup&utm_content=cppmt5_en) and generate one at [https://mrpc.pro/my](https://mrpc.pro/my). Provide it via the `MRPC_API_KEY` environment variable (or the constructor / `config.json`):
 
 ```bash
 export MRPC_API_KEY=your_mrpc_token    # from https://mrpc.pro/my

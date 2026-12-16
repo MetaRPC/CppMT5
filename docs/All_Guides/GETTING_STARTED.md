@@ -59,7 +59,7 @@ examples). Turn the demos off with `-DBUILD_DEMOS=OFF`.
 
 Connecting to MetaRPC production (`mt5.mrpc.pro:443`) needs an API key:
 
-1. **Sign up** — free at [https://mrpc.pro/signup](https://mrpc.pro/signup).
+1. **Sign up** — free at [https://mrpc.pro/signup](https://mrpc.pro/signup?lang=en&utm_source=github&utm_medium=referral&utm_campaign=sdk_docs_signup&utm_content=cppmt5_en).
 2. **Generate a key** — in the portal at [https://mrpc.pro/my](https://mrpc.pro/my), under **API Keys**.
 3. **Provide it** — the SDK reads `MRPC_API_KEY` from the environment (falling back to `"TRIAL"`), and sends it as the `apikey` metadata header on every call. You can also pass it to the layer constructor or set `api_key` in `config.json`.
 
